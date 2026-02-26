@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Press Me</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #f0f4ff;
+      font-family: sans-serif;
+    }
+    button {
+      padding: 16px 32px;
+      font-size: 1.2rem;
+      background: #6c63ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.1s, background 0.2s;
+    }
+    button:hover { background: #574fd6; }
+    button:active { transform: scale(0.96); }
+    #msg { margin-top: 20px; font-size: 1.5rem; color: #333; }
+  </style>
+</head>
+<body>
+  <div style="text-align:center">
+    <button onclick="document.getElementById('msg').textContent = 'Hi! 👋'">Press Me</button>
+    <div id="msg"></div>
+  </div>
+</body>
+</html>
